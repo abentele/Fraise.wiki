@@ -1,8 +1,3 @@
-There will never be a Leopard version of Fraise. Indeed, Snow Leopard is the future and taking care of two parallel versions of Smultron would cost me a lot of time to the detriment of new features. I am really sorry and I understand if you are disappointed. For those who are still running Leopard, you can use the last official version by Peter Borg available on smultron.sourceforge.net
+There will never be a Leopard version of Fraise. Indeed, Snow Leopard is the future and taking care of two parallel versions of Fraise would cost me a lot of time to the detriment of new features. I am really sorry and I understand if you are disappointed. For those who are still running Leopard, you can use the last official version of Smultron by Peter Borg available on http://smultron.sourceforge.net
 
-
-I have successfully built and run a Leopard version of Smultron 3.7.1 but there's a couple of bug, notably with document visualization and new functions not available in Leopard. It made me think of a Leopard version and I decided that this fork of Smultron will not support it.
-
-Indeed, Snow Leopard is the future and taking care of two parallel versions of Smultron would cost me a lot of time to the detriment of new features. I am really sorry and I understand if you are disappointed. For those who are still running Leopard, you can use the last official version by Peter Borg available at http://smultron.sourceforge.net
-
-However, if someone running leopard wants to maintain a Leopard version, I am ready to help.
+However, if someone running leopard wants to build and maintain a Leopard version, I am ready to help.
